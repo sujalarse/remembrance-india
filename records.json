@@ -151,5 +151,39 @@
     "died": "",
     "place": "",
     "verified": true
+  },
+  {
+    "id": "khetarpal",
+    "type": "Profiles",
+    "title": "Arun Khetarpal",
+    "image": "nwm0",
+    "source": "https://honourpoint.in/profile/2nd-lt-arun-khetarpal-pvc/",
+    "body": "Born in Pune, Arun Khetarpal studied at the Lawrence School in Sanawar. He entered the National Defence Academy in 1967 and joined 17 Poona Horse in June 1971.\n\nSix months later, his regiment supported infantry crossing the Basantar River in the Shakargarh sector. When the squadron at Jarpal called for reinforcements, Khetarpal moved forward with his tanks. He continued fighting after his tank caught fire and died defending the position. He received the Param Vir Chakra posthumously.",
+    "state": "Maharashtra",
+    "war": "Indo-Pakistani War of 1971",
+    "year": "1971",
+    "rank": "Second Lieutenant",
+    "unit": "17 Poona Horse",
+    "born": "1950-10-14",
+    "died": "1971-12-16",
+    "place": "National War Memorial, New Delhi",
+    "verified": true
+  },
+  {
+    "id": "ekka",
+    "type": "Profiles",
+    "title": "Albert Ekka",
+    "image": "nwm0",
+    "source": "https://honourpoint.in/profile/lance-naik-albert-ekka-pvc/",
+    "body": "Albert Ekka came from Zari village in what is now Gumla district, Jharkhand. On his twentieth birthday he enlisted in the Bihar Regiment. By December 1971 he was serving with 14 Guards.\n\nHis battalion advanced on Gangasagar, where fortified positions around a railway station blocked the route ahead. Ekka attacked a machine gun position and continued despite his wounds, helping his company reach another strongpoint. He died in the action and received the Param Vir Chakra posthumously.",
+    "state": "Jharkhand",
+    "war": "Indo-Pakistani War of 1971",
+    "year": "1971",
+    "rank": "Lance Naik",
+    "unit": "14 Guards",
+    "born": "1942-12-27",
+    "died": "1971-12-03",
+    "place": "National War Memorial, New Delhi",
+    "verified": true
   }
 ]
